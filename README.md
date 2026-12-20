@@ -36,7 +36,7 @@
 </p>
 
 <p align="center">
-  <a href="demo-video.mp4">Watch the demo video</a>
+  <a href="launch-film.mp4">Watch the demo video</a>
 </p>
 
 ## Download for your system
