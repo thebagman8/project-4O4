@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PROJECT 4O4 — The World of Builders</title>
+<meta name="description" content="Download PROJECT 4O4 v0.200.0 for Windows, macOS and Linux. One AI coding platform: community, groups, projects, live rooms, IDE and agents.">
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<style>
+  *{box-sizing:border-box;margin:0}
+  :root{--bg:#050507;--ink:#f5f5f7;--muted:#a1a1aa;--blue:#2997ff;--line:rgba(255,255,255,.14)}
+  body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",Inter,system-ui,sans-serif;overflow-x:hidden}
+  .aurora{position:fixed;inset:-40%;background:radial-gradient(40% 32% at 22% 28%,rgba(41,151,255,.34),transparent 70%),radial-gradient(36% 30% at 78% 18%,rgba(120,80,255,.28),transparent 70%),radial-gradient(42% 36% at 55% 85%,rgba(0,220,190,.16),transparent 70%);filter:blur(30px);animation:drift 16s ease-in-out infinite alternate;pointer-events:none}
+  @keyframes drift{to{transform:translate(4%,3%) scale(1.08) rotate(2deg)}}
+  .grid{position:fixed;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:72px 72px;mask-image:radial-gradient(70% 60% at 50% 35%,#000,transparent);pointer-events:none}
+  main{position:relative;max-width:1120px;margin:0 auto;padding:28px 22px 90px;text-align:center}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:6px 2px 54px}
+  nav img{width:44px;height:44px;object-fit:contain}
+  .pill{border:1px solid var(--line);border-radius:999px;padding:7px 14px;color:var(--muted);font-size:13px;backdrop-filter:blur(12px)}
+  .logo{width:min(210px,46vw);filter:drop-shadow(0 24px 70px rgba(41,151,255,.35));animation:float 5s ease-in-out infinite}
+  @keyframes float{50%{transform:translateY(-12px)}}
+  h1{font-size:clamp(52px,10vw,118px);letter-spacing:-.045em;line-height:.95;margin-top:18px}
+  h1 span{background:linear-gradient(92deg,#fff,#9fd2ff 45%,#7dd7ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .tag{letter-spacing:.42em;color:var(--muted);font-size:clamp(11px,2vw,15px);margin-top:16px}
+  .sub{max-width:680px;margin:26px auto 0;color:#d4d4d8;font-size:clamp(17px,2.4vw,21px);line-height:1.55}
+  .gate{margin:38px auto 0;max-width:460px;border:1px solid var(--line);border-radius:26px;padding:24px;background:rgba(255,255,255,.055);backdrop-filter:blur(22px);box-shadow:0 30px 90px rgba(0,0,0,.5)}
+  .gate p{color:var(--muted);font-size:14px;margin-bottom:16px}
+  .cf-turnstile{display:flex;justify-content:center;min-height:65px}
+  .downloads{display:none;margin-top:34px}
+  .downloads.open{display:block;animation:rise .7s cubic-bezier(.2,.9,.2,1)}
+  @keyframes rise{from{opacity:0;transform:translateY(26px)}}
+  .big{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;font-size:clamp(19px,3vw,25px);padding:20px 46px;border-radius:999px;box-shadow:0 18px 55px rgba(41,151,255,.45);transition:transform .2s}
+  .big:hover{transform:scale(1.045)}
+  .os{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+  .os a{color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:16px;padding:13px 20px;background:rgba(255,255,255,.05);backdrop-filter:blur(14px)}
+  .os a:hover{border-color:var(--blue)}
+  .note{color:var(--muted);font-size:13px;margin-top:16px;line-height:1.6}
+  .film{margin:76px auto 0;border-radius:30px;overflow:hidden;border:1px solid var(--line);box-shadow:0 50px 140px rgba(0,0,0,.65),0 0 90px rgba(41,151,255,.16)}
+  video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:26px;text-align:left}
+  .card{border:1px solid var(--line);border-radius:24px;padding:24px;background:rgba(255,255,255,.045);backdrop-filter:blur(18px)}
+  .card h3{font-size:19px;margin-bottom:8px}
+  .card p{color:var(--muted);line-height:1.55;font-size:15px}
+  footer{margin-top:70px;color:var(--muted);font-size:13px;line-height:1.8}
+  footer a{color:#d4d4d8}
+</style>
+</head>
+<body>
+<div class="aurora"></div><div class="grid"></div>
+<main>
+  <nav><img src="logo.png" alt="PROJECT 4O4 logo"><span class="pill">v0.200.0 · checkpoint build</span></nav>
+  <img class="logo" src="logo.png" alt="PROJECT 4O4">
+  <h1>PROJECT <span>4O4</span></h1>
+  <div class="tag">THE WORLD OF BUILDERS</div>
+  <p class="sub">One platform for people who build: community, groups, live rooms, projects, a full IDE and AI agents that work for everyone, no personal API key needed.</p>
+
+  <section class="gate" id="gate">
+    <p>Quick human check, then the download opens.</p>
+    <!-- Cloudflare Turnstile. Replace the test sitekey with the real
+         sitekey from the Cloudflare dashboard before launch; the
+         secret key goes in the Pages Function environment. -->
+    <div class="cf-turnstile" data-sitekey="1x00000000000000000000AA" data-theme="dark" data-callback="humanOk"></div>
+  </section>
+
+  <section class="downloads" id="downloads">
+    <a class="big" id="bigDownload" href="https://github.com/thebagman8/project-4O4/releases/download/v0.200.0/PROJECT.4O4_0.200.0_x64-setup.exe">DOWNLOAD</a>
+    <div class="os">
+      <a href="https://github.com/thebagman8/project-4O4/releases/download/v0.200.0/PROJECT.4O4_0.200.0_x64-setup.exe">Windows · setup.exe</a>
+      <a href="https://github.com/thebagman8/project-4O4/releases/download/v0.200.0/PROJECT.4O4_0.200.0_x64_en-US.msi">Windows · MSI</a>
+      <a href="https://github.com/thebagman8/project-4O4/releases/download/v0.200.0/PROJECT.4O4_0.200.0_universal.dmg">macOS · universal DMG</a>
+      <a href="https://github.com/thebagman8/project-4O4/releases/download/v0.200.0/PROJECT.4O4_0.200.0_amd64.AppImage">Linux · AppImage</a>
+      <a href="https://github.com/thebagman8/project-4O4/releases/download/v0.200.0/PROJECT.4O4_0.200.0_amd64.deb">Linux · deb</a>
+    </div>
+    <p class="note">Free for solo builders, with a 7-day trial of Pro / Studio and no card.<br>
+    Installers are not code-signed yet: on Windows choose More info, then Run anyway. On macOS choose Open anyway.</p>
+  </section>
+
+  <section class="film">
+    <video src="launch-film.mp4" controls playsinline preload="metadata" poster="logo.png"></video>
+  </section>
+
+  <section class="cards">
+    <div class="card"><h3>Build together, live</h3><p>Open a project, invite your group, jump into a live room, share code with live cursors and control who can edit.</p></div>
+    <div class="card"><h3>AI for everyone</h3><p>Shared AI works out of the box. Agents plan, edit with diff approval, run tests and explain errors.</p></div>
+    <div class="card"><h3>A real IDE</h3><p>Native app for Windows, macOS and Linux: editor, terminal, git, debugger, extensions and auto-update.</p></div>
+    <div class="card"><h3>Private by design</h3><p>End-to-end encrypted direct messages, scoped permissions and honest empty states. No fake anything.</p></div>
+  </section>
+
+  <footer>
+    PROJECT 4O4 v0.200.0 · checkpoint build for install testing, not 1.0.0 yet<br>
+    <a href="https://github.com/thebagman8/project-4O4/releases/tag/v0.200.0">All downloads and checksums on GitHub</a>
+  </footer>
+</main>
+<script>
+  function humanOk(){
+    document.getElementById('gate').style.display='none';
+    document.getElementById('downloads').classList.add('open');
+  }
+  // Point the big button at the visitor's OS.
+  var ua = navigator.userAgent;
+  var big = document.getElementById('bigDownload');
+  var base = 'https://github.com/thebagman8/project-4O4/releases/download/v0.200.0/';
+  if (/Mac/i.test(ua)) big.href = base + 'PROJECT.4O4_0.200.0_universal.dmg';
+  else if (/Linux/i.test(ua) && !/Android/i.test(ua)) big.href = base + 'PROJECT.4O4_0.200.0_amd64.AppImage';
+</script>
+</body>
+</html>
