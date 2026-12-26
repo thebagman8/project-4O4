@@ -1,33 +1,33 @@
 {
-  "version": "1.0.34",
+  "version": "1.0.35",
   "channel": "stable",
   "publishedAt": "2026-12-26",
-  "notes": "PROJECT 4O4 v1.0.34 for Windows, macOS and Linux. Free for solo builders, with a 7-day trial of Pro / Studio and no card.",
-  "releaseUrl": "https://github.com/thebagman8/project-4o4-releases/releases/tag/v1.0.34",
+  "notes": "PROJECT 4O4 v1.0.35 for Windows, macOS and Linux. Free for solo builders, with a 7-day trial of Pro / Studio and no card.",
+  "releaseUrl": "https://github.com/thebagman8/project-4o4-releases/releases/tag/v1.0.35",
   "platforms": {
     "linux-x86_64": {
-      "url": "https://github.com/thebagman8/project-4o4-releases/releases/download/v1.0.34/PROJECT.4O4_1.0.34_amd64.AppImage",
-      "sha256": "d1ef28aa17bacabaecc8d14a5a46e80aa97617c1c0bfabc22938283150a50569",
-      "size": 95054328,
-      "fileName": "PROJECT.4O4_1.0.34_amd64.AppImage"
+      "url": "https://github.com/thebagman8/project-4o4-releases/releases/download/v1.0.35/PROJECT.4O4_1.0.35_amd64.AppImage",
+      "sha256": "371b430abf62f31cd766532448d1f4e80147742a3167fb71309cd19328cdc065",
+      "size": 95058424,
+      "fileName": "PROJECT.4O4_1.0.35_amd64.AppImage"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/thebagman8/project-4o4-releases/releases/download/v1.0.34/PROJECT.4O4_1.0.34_universal.dmg",
-      "sha256": "3621b7ea39b52b05cf64364e3e19973227f1d08a1b53e8dc3250c29d58e2e8eb",
-      "size": 30148686,
-      "fileName": "PROJECT.4O4_1.0.34_universal.dmg"
+      "url": "https://github.com/thebagman8/project-4o4-releases/releases/download/v1.0.35/PROJECT.4O4_1.0.35_universal.dmg",
+      "sha256": "2b3d01c4b0bdc1b9e897792b0469f9257fbe76da2dcb3faad1777b49ac0f2574",
+      "size": 30149417,
+      "fileName": "PROJECT.4O4_1.0.35_universal.dmg"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/thebagman8/project-4o4-releases/releases/download/v1.0.34/PROJECT.4O4_1.0.34_universal.dmg",
-      "sha256": "3621b7ea39b52b05cf64364e3e19973227f1d08a1b53e8dc3250c29d58e2e8eb",
-      "size": 30148686,
-      "fileName": "PROJECT.4O4_1.0.34_universal.dmg"
+      "url": "https://github.com/thebagman8/project-4o4-releases/releases/download/v1.0.35/PROJECT.4O4_1.0.35_universal.dmg",
+      "sha256": "2b3d01c4b0bdc1b9e897792b0469f9257fbe76da2dcb3faad1777b49ac0f2574",
+      "size": 30149417,
+      "fileName": "PROJECT.4O4_1.0.35_universal.dmg"
     },
     "windows-x86_64": {
-      "url": "https://github.com/thebagman8/project-4o4-releases/releases/download/v1.0.34/PROJECT.4O4_1.0.34_x64-setup.exe",
-      "sha256": "6ceaf11dc2716c20730dde6339491b802fa5a8fd52e79c2ca2f3ee1e68a13e28",
-      "size": 14959100,
-      "fileName": "PROJECT.4O4_1.0.34_x64-setup.exe"
+      "url": "https://github.com/thebagman8/project-4o4-releases/releases/download/v1.0.35/PROJECT.4O4_1.0.35_x64-setup.exe",
+      "sha256": "645e07f96026493af65257f516d0fc0c0b3100802234e64b51526fe7a4fa4a34",
+      "size": 14958616,
+      "fileName": "PROJECT.4O4_1.0.35_x64-setup.exe"
     }
   }
 }
