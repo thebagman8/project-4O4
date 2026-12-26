@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thebagman8.github.io/project-4O4/sitemap.xml

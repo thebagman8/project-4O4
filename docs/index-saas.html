@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PROJECT 4O4 — AI Coding Platform & IDE | Download for Windows, macOS, Linux</title>
+<meta name="description" content="Download PROJECT 4O4, the all-in-one AI coding platform: full IDE, AI agents, groups, live rooms, messaging and projects. Free for solo builders, 7-day Studio trial, Windows, macOS and Linux.">
+<meta name="keywords" content="PROJECT 4O4, AI coding platform, AI IDE, code editor, AI agents, collaborative coding, developer platform, download">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://thebagman8.github.io/project-4O4/">
+<meta property="og:title" content="PROJECT 4O4 — The World of Builders">
+<meta property="og:description" content="One AI coding platform: community, groups, live rooms, a full IDE and AI agents. Download for Windows, macOS and Linux.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thebagman8.github.io/project-4O4/">
+<meta property="og:image" content="https://thebagman8.github.io/project-4O4/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PROJECT 4O4 — The World of Builders">
+<meta name="twitter:description" content="All-in-one AI coding platform: IDE, AI agents, groups and live rooms. Free download.">
+<meta name="twitter:image" content="https://thebagman8.github.io/project-4O4/logo.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PROJECT 4O4","alternateName":"The World of Builders","applicationCategory":"DeveloperApplication","operatingSystem":"Windows, macOS, Linux","url":"https://thebagman8.github.io/project-4O4/","downloadUrl":"https://thebagman8.github.io/project-4O4/","softwareVersion":"1.0.34","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"All-in-one AI coding platform with a full IDE, AI agents, groups, live rooms, messaging and projects."}</script>
+<link rel="icon" type="image/png" href="logo.png">
+<style>
+  :root{
+    --bg:#000; --panel:#161617; --panel2:#1c1c1e; --text:#f5f5f7; --muted:#a1a1a6;
+    --faint:#86868b; --line:rgba(255,255,255,.09); --blue:#2997ff; --blue2:#0071e3;
+    --radius:24px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.5}
+  a{color:var(--blue);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+
+  /* Nav */
+  header{position:sticky;top:0;z-index:10;background:rgba(0,0,0,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+  nav{display:flex;align-items:center;gap:28px;height:56px}
+  .brand{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:700;letter-spacing:.02em;font-size:15px}
+  .brand:hover{text-decoration:none}
+  .brand img{width:28px;height:28px;object-fit:contain}
+  .navlinks{display:flex;gap:26px;margin-left:auto;font-size:14px}
+  .navlinks a{color:var(--muted)}
+  .navlinks a:hover{color:var(--text);text-decoration:none}
+  .btn{display:inline-block;background:var(--blue2);color:#fff;font-weight:600;font-size:15px;padding:10px 22px;border-radius:980px;border:1px solid transparent;transition:background .2s,transform .2s;cursor:pointer}
+  .btn:hover{background:#0077ed;text-decoration:none;transform:translateY(-1px)}
+  .btn.ghost{background:transparent;color:var(--blue);border-color:rgba(41,151,255,.5)}
+  .btn.ghost:hover{background:rgba(41,151,255,.1)}
+  .btn.small{padding:7px 16px;font-size:14px}
+  @media(max-width:640px){.navlinks{display:none}nav{gap:14px}.btn.small{margin-left:auto}}
+
+  /* Hero */
+  .hero{text-align:center;padding:88px 0 64px;position:relative}
+  .hero::before{content:"";position:absolute;inset:-40px 0 auto;height:520px;background:radial-gradient(560px 300px at 50% 0%,rgba(0,113,227,.22),transparent 70%);pointer-events:none}
+  .hero>*{position:relative}
+  .hero .logo{width:132px;height:auto}
+  .eyebrow{letter-spacing:.38em;color:var(--faint);font-size:12px;font-weight:600;margin-top:26px}
+  h1{font-size:clamp(46px,8vw,86px);letter-spacing:-.04em;line-height:1.02;font-weight:700;margin-top:18px}
+  h1 .dim{color:var(--faint)}
+  .sub{color:var(--muted);font-size:clamp(17px,2.4vw,21px);line-height:1.55;max-width:640px;margin:24px auto 0}
+  .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:36px}
+  .cta .btn{font-size:17px;padding:14px 32px}
+  .heronote{color:var(--faint);font-size:14px;margin-top:18px}
+  .pill{display:inline-block;margin-top:22px;color:var(--muted);font-size:13px;border:1px solid var(--line);border-radius:980px;padding:6px 14px;background:rgba(255,255,255,.03)}
+
+  section{padding:72px 0 8px}
+  section[id]{scroll-margin-top:64px}
+  .kicker{letter-spacing:.3em;color:var(--blue);font-size:12px;font-weight:700;text-align:center}
+  h2{font-size:clamp(32px,5vw,50px);letter-spacing:-.03em;line-height:1.08;text-align:center;margin-top:14px;font-weight:700}
+  .lead{color:var(--muted);font-size:18px;text-align:center;max-width:620px;margin:16px auto 0;line-height:1.55}
+
+  /* Download cards */
+  .os{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:44px}
+  .card{display:block;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:34px 28px;transition:transform .25s,border-color .25s,background .25s}
+  .card:hover{transform:translateY(-4px);border-color:rgba(41,151,255,.65);background:var(--panel2);text-decoration:none}
+  .card svg{width:46px;height:46px;margin-bottom:22px}
+  .card h3{font-size:23px;letter-spacing:-.01em}
+  .card p{color:var(--faint);font-size:14.5px;line-height:1.55;margin-top:7px;min-height:45px}
+  .card .meta{color:var(--faint);font-size:13px;margin-top:14px}
+  .card .dl{color:var(--blue);font-size:16px;font-weight:600;margin-top:8px;display:block}
+  .alt{margin-top:20px;color:var(--faint);font-size:14px;text-align:center}
+  .note{color:var(--faint);font-size:13.5px;line-height:1.7;margin:22px auto 0;max-width:680px;text-align:center}
+
+  /* Film */
+  .film{margin-top:44px;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#000}
+  video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+
+  /* Features */
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:44px}
+  .feature{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px}
+  .feature svg{width:34px;height:34px;margin-bottom:18px}
+  .feature h3{font-size:20px;letter-spacing:-.01em}
+  .feature p{color:var(--muted);font-size:15px;line-height:1.6;margin-top:8px}
+
+  /* Pricing */
+  .toggle{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:38px;font-size:15px;color:var(--muted)}
+  .toggle .save{color:var(--blue);font-size:13px;font-weight:600}
+  .switch{position:relative;width:52px;height:30px;flex:none}
+  .switch input{opacity:0;width:100%;height:100%;position:absolute;inset:0;cursor:pointer;z-index:1;margin:0}
+  .track{position:absolute;inset:0;background:#39393d;border-radius:980px;transition:background .2s}
+  .track::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:transform .2s}
+  .switch input:checked + .track{background:var(--blue2)}
+  .switch input:checked + .track::after{transform:translateX(22px)}
+  .switch input:focus-visible + .track{outline:2px solid var(--blue);outline-offset:3px}
+  .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:34px;align-items:stretch}
+  .plan{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:36px 30px;display:flex;flex-direction:column}
+  .plan.featured{border-color:rgba(41,151,255,.65);background:linear-gradient(180deg,rgba(0,113,227,.12),var(--panel) 55%)}
+  .plan .tag{align-self:flex-start;color:var(--blue);font-size:12px;font-weight:700;letter-spacing:.18em;border:1px solid rgba(41,151,255,.5);border-radius:980px;padding:4px 11px;margin-bottom:16px}
+  .plan h3{font-size:22px;letter-spacing:-.01em}
+  .plan .who{color:var(--faint);font-size:14.5px;margin-top:6px;min-height:44px;line-height:1.5}
+  .price{margin-top:20px;font-size:52px;font-weight:700;letter-spacing:-.03em;line-height:1}
+  .price .per{font-size:16px;font-weight:500;color:var(--faint);letter-spacing:0}
+  .billnote{color:var(--faint);font-size:13.5px;margin-top:8px;min-height:20px}
+  .plan ul{list-style:none;margin:24px 0 30px;flex:1}
+  .plan li{color:var(--muted);font-size:15px;line-height:1.5;padding:7px 0 7px 28px;position:relative}
+  .plan li::before{content:"";position:absolute;left:2px;top:13px;width:14px;height:8px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
+  .plan .btn{text-align:center;width:100%;padding:13px 22px;font-size:16px}
+  .seats,.billing{max-width:760px;margin:26px auto 0;text-align:center;color:var(--muted);font-size:14.5px;line-height:1.65}
+  .billing{border:1px solid var(--line);border-radius:18px;padding:18px 24px;background:rgba(255,255,255,.03)}
+  .billing strong{color:var(--text)}
+
+  /* FAQ */
+  .faq{max-width:760px;margin:42px auto 0}
+  details{border-bottom:1px solid var(--line)}
+  details:first-child{border-top:1px solid var(--line)}
+  summary{cursor:pointer;list-style:none;padding:22px 36px 22px 4px;font-size:17px;font-weight:600;position:relative}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";position:absolute;right:8px;top:16px;font-size:24px;font-weight:400;color:var(--blue);transition:transform .2s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{color:var(--muted);font-size:15.5px;line-height:1.65;padding:0 4px 24px;max-width:680px}
+
+  .final{text-align:center;padding:96px 0 24px}
+  .final img{width:84px;height:auto}
+  footer{border-top:1px solid var(--line);margin-top:72px;padding:30px 0 44px;color:var(--faint);font-size:13px;line-height:1.8;text-align:center}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="#top"><img src="logo.png" alt="">PROJECT 4O4</a>
+      <div class="navlinks">
+        <a href="#download">Download</a>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <a class="btn small" href="#download">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+
+    <section class="hero" style="padding-top:88px">
+      <img class="logo" src="logo.png" alt="PROJECT 4O4 logo">
+      <div class="eyebrow">THE WORLD OF BUILDERS</div>
+      <h1>Build together.<br><span class="dim">In one place.</span></h1>
+      <p class="sub">Community, groups, live rooms, projects, a full IDE and AI agents — one native app for Windows, macOS and Linux, instead of a pile of separate tools.</p>
+      <div class="cta">
+        <a class="btn" href="#download">Download free</a>
+        <a class="btn ghost" href="#pricing">See pricing</a>
+      </div>
+      <p class="heronote">Free for solo builders &middot; 7-day Studio trial &middot; No card required</p>
+      <div><span class="pill">v1.0 prepared — downloads below are v1.0.34 until 1.0 publishes</span></div>
+    </section>
+
+    <section id="download">
+      <div class="kicker">DOWNLOAD</div>
+      <h2>Choose your platform</h2>
+      <p class="lead">The real native app, with in-app update checks. Pick your operating system and you are in.</p>
+      <div class="os">
+        <a class="card" href="downloads/PROJECT.4O4_1.0.34_x64-setup.exe" download>
+          <svg viewBox="0 0 24 24" fill="#2997ff" aria-label="Windows"><path d="M3 5.5 10.8 4.4v7.1H3zM12 4.2 21 3v8.5h-9zM3 12.5h7.8v7.1L3 18.5zM12 12.5h9V21l-9-1.2z"/></svg>
+          <h3>Windows</h3>
+          <p>Windows 10 and 11, 64-bit. The full native app with auto-update.</p>
+          <span class="meta">v1.0.34 &middot; about 15 MB &middot; .exe installer</span>
+          <span class="dl">Download for Windows</span>
+        </a>
+        <a class="card" href="downloads/PROJECT.4O4_1.0.34_universal.dmg" download>
+          <svg viewBox="0 0 24 24" fill="#f5f5f7" aria-label="macOS"><path d="M16.7 12.9c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 2.9-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.5-1-2.5-3.8ZM14.2 5.6c.7-.8 1.1-1.9 1-3-1 0-2.1.6-2.8 1.4-.6.7-1.2 1.9-1 3 1 .1 2.1-.6 2.8-1.4Z"/></svg>
+          <h3>macOS</h3>
+          <p>Universal build for Apple silicon and Intel Macs.</p>
+          <span class="meta">v1.0.34 &middot; about 29 MB &middot; .dmg</span>
+          <span class="dl">Download for macOS</span>
+        </a>
+        <a class="card" href="downloads/PROJECT.4O4_1.0.34_amd64.AppImage" download>
+          <img src="tux.svg" alt="Linux" style="width:42px;height:50px;margin-bottom:16px;display:block">
+          <h3>Linux</h3>
+          <p>AppImage for any modern distribution, no install needed.</p>
+          <span class="meta">v1.0.34 &middot; about 91 MB &middot; AppImage</span>
+          <span class="dl">Download for Linux</span>
+        </a>
+      </div>
+      <p class="alt">Also available: <a href="downloads/PROJECT.4O4_1.0.34_x64_en-US.msi" download>Windows MSI</a> &middot; <a href="downloads/PROJECT.4O4_1.0.34_amd64.deb" download>Linux deb</a> &middot; <a href="downloads/SHA256SUMS.txt" download>SHA-256 checksums</a></p>
+      <p class="note">Installers are not code-signed yet, so your system may warn you on first launch. On Windows choose <strong>More info</strong>, then <strong>Run anyway</strong>. On macOS, right-click the app and choose <strong>Open</strong>, or allow it under Privacy &amp; Security. Downloads are v1.0.34 today; v1.0 is prepared and publishes after final approval. On Linux, make the AppImage executable first (chmod +x), then run it.</p>
+    </section>
+
+    <section id="film">
+      <div class="kicker">WATCH</div>
+      <h2>See it in motion</h2>
+      <div class="film">
+        <video src="launch-film.mp4" controls playsinline preload="metadata" poster="film-poster.jpg"></video>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="kicker">FEATURES</div>
+      <h2>Your whole workshop,<br>one window</h2>
+      <p class="lead">Open a project, invite your people, jump into a live room, write code with AI beside you, and publish — without leaving the app.</p>
+      <div class="features">
+        <div class="feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#2997ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg>
+          <h3>A full IDE at the center</h3>
+          <p>A real workspace for your code, not a web page in a frame. Edit, run and ship from the same place you talk to your team.</p>
+        </div>
+        <div class="feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#2997ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="13" height="12" rx="3"/><path d="m15.5 10.5 6-3.5v10l-6-3.5"/></svg>
+          <h3>Live rooms and calls</h3>
+          <p>Open a live work room inside your group, share your screen and keep building while you talk. Tools float, dock and collapse without losing state.</p>
+        </div>
+        <div class="feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#2997ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.2 3.4-5 6.5-5s5.7 1.8 6.5 5M16.5 5.2a3.5 3.5 0 0 1 0 6.1M18.6 15.4c1.6.7 2.6 2.2 3 4.6"/></svg>
+          <h3>Groups and subgroups</h3>
+          <p>Every group carries its own chats, projects and controls over who can do what. Subgroups are for everyone; larger teams simply get more capacity.</p>
+        </div>
+        <div class="feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#2997ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7Z"/><path d="M19 15.5l.8 2.2 2.2.8-2.2.8L19 21.5l-.8-2.2-2.2-.8 2.2-.8Z"/></svg>
+          <h3>AI agents, no API key</h3>
+          <p>AI help works out of the box for everyone. Nobody has to paste a personal API key to get started.</p>
+        </div>
+        <div class="feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#2997ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7"/><circle cx="12" cy="15.5" r="1.4" fill="#2997ff" stroke="none"/></svg>
+          <h3>Private by design</h3>
+          <p>Direct messages are end-to-end encrypted: only the cipher leaves your device. Security checks are part of the workflow, not an afterthought.</p>
+        </div>
+        <div class="feature">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#2997ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19.5 12 3l7 16.5-7-3.4Z"/><path d="M12 16.1V21"/></svg>
+          <h3>Projects to publish</h3>
+          <p>Plan with tasks, build together, check security and publish — with update checks on all three platforms (Windows installs in place; macOS and Linux download the new build).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="kicker">PRICING</div>
+      <h2>Start free.<br>Grow when you do.</h2>
+      <p class="lead">Every paid plan starts with a 7-day free trial. No card required.</p>
+
+      <div class="toggle">
+        <span id="label-monthly">Monthly</span>
+        <label class="switch">
+          <input type="checkbox" id="billing-toggle" aria-label="Show yearly pricing">
+          <span class="track"></span>
+        </label>
+        <span id="label-yearly">Yearly</span>
+        <span class="save">two months free</span>
+      </div>
+
+      <div class="plans">
+        <div class="plan">
+          <h3>Free</h3>
+          <p class="who">For solo builders getting started.</p>
+          <div class="price">$0<span class="per"> / forever</span></div>
+          <p class="billnote">No card, no expiry.</p>
+          <ul>
+            <li>Full native app on Windows, macOS and Linux</li>
+            <li>Community, groups and subgroups</li>
+            <li>IDE workspace and projects</li>
+            <li>AI help — 50 requests a day, no API key</li>
+            <li>End-to-end encrypted direct messages</li>
+            <li>Auto-update</li>
+          </ul>
+          <a class="btn ghost" href="#download">Download</a>
+        </div>
+
+        <div class="plan featured">
+          <h3>Pro</h3>
+          <p class="who">For builders who ship every day.</p>
+          <div class="price"><span data-monthly="$8" data-yearly="$80">$8</span><span class="per" data-monthly=" / month" data-yearly=" / year"> / month</span></div>
+          <p class="billnote" data-monthly="7-day free trial, no card required." data-yearly="Billed yearly. 7-day free trial, no card required.">7-day free trial, no card required.</p>
+          <ul>
+            <li>Everything in Free</li>
+            <li>AI help — 500 requests a day</li>
+            <li>More groups, subgroups and project capacity</li>
+            <li>Live rooms and calls for your projects</li>
+            <li>Auto-update</li>
+          </ul>
+          <a class="btn" href="#download">Download</a>
+        </div>
+
+        <div class="plan">
+          <h3>Studio</h3>
+          <p class="who">For startups and teams building together.</p>
+          <div class="price"><span data-monthly="$49" data-yearly="$490">$49</span><span class="per" data-monthly=" / month" data-yearly=" / year"> / month</span></div>
+          <p class="billnote" data-monthly="7-day free trial, no card required." data-yearly="Billed yearly. 7-day free trial, no card required.">7-day free trial, no card required.</p>
+          <ul>
+            <li>Everything in Pro</li>
+            <li>AI help — 2,000 requests a day</li>
+            <li>Team seats for your whole group</li>
+            <li>Largest group, subgroup and project capacity</li>
+            <li>Paid cloud computer for heavy sessions</li>
+            <li>Team controls over roles and access</li>
+          </ul>
+          <a class="btn ghost" href="#download">Download</a>
+        </div>
+      </div>
+
+      <p class="seats">Seats: Studio is built for teams. Add extra employee seats as your group grows — extra seats are priced per seat, and the total is calculated for you before you pay.</p>
+      <p class="billing"><strong>Billing is not connected yet.</strong> You cannot buy Pro or Studio today, and no payment will be taken. Download the app now, use it free, and start the 7-day trial with no card — paid checkout opens when billing goes live.</p>
+    </section>
+
+    <section id="faq">
+      <div class="kicker">FAQ</div>
+      <h2>Questions, answered</h2>
+      <div class="faq">
+        <details>
+          <summary>Is PROJECT 4O4 free?</summary>
+          <p>Yes. Free is $0 forever for solo builders, with the full native app, groups, the IDE workspace and daily AI help. Pro is $8 a month or $80 a year, and Studio is $49 a month or $490 a year, when billing opens.</p>
+        </details>
+        <details>
+          <summary>How does the 7-day trial work?</summary>
+          <p>Download the app and start a 7-day trial of Studio. No card is required, so there is nothing to cancel and nothing that can be charged by surprise.</p>
+        </details>
+        <details>
+          <summary>Can I buy Pro or Studio today?</summary>
+          <p>Not yet — billing is not connected, so paid checkout is not open and the buttons on this page download the app rather than taking payment. The free plan and the no-card trial are how you start today.</p>
+        </details>
+        <details>
+          <summary>Why does my system warn me when I install?</summary>
+          <p>The installers are not code-signed yet. On Windows choose More info, then Run anyway. On macOS, right-click the app and choose Open, or allow it under Privacy &amp; Security. You can verify any download against the published SHA-256 checksums.</p>
+        </details>
+        <details>
+          <summary>Is this version 1.0.0?</summary>
+          <p>Version 1.0 is prepared. The download today is v1.0.34, real runnable software, and the in-app update check will offer 1.0 when it publishes (Windows installs in place; macOS and Linux download the new build). Payments are prepared but not connected yet.</p>
+        </details>
+        <details>
+          <summary>Do I need my own AI API key?</summary>
+          <p>No. AI help works for everyone out of the box, within your plan's daily allowance — 50 requests a day on Free, 500 on Pro and 2,000 on Studio.</p>
+        </details>
+        <details>
+          <summary>How do team seats work?</summary>
+          <p>Studio includes seats for your team, with controls over roles and access. When your group grows, you add extra employee seats per seat, and the price is calculated for you before checkout.</p>
+        </details>
+        <details>
+          <summary>Which platforms are supported?</summary>
+          <p>Windows 10 and 11 (64-bit installer or MSI), macOS on Apple silicon and Intel (universal DMG), and Linux (AppImage or deb). Every platform gets the same app and update checks; Windows updates in place, macOS and Linux download the new build.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="final">
+      <img src="logo.png" alt="PROJECT 4O4 logo">
+      <h2>Your world of builders<br>is one download away.</h2>
+      <div class="cta">
+        <a class="btn" href="#download">Download free</a>
+      </div>
+      <p class="heronote">7-day Studio trial &middot; No card required</p>
+    </section>
+
+    <footer>
+      PROJECT 4O4 v1.0 prepared &middot; current download v1.0.34<br>
+      Installers are unsigned for now &middot; Billing is not connected yet &middot; <a href="downloads/SHA256SUMS.txt" download>SHA-256 checksums</a>
+    </footer>
+
+  </div>
+</main>
+
+<script>
+  (function () {
+    var toggle = document.getElementById('billing-toggle');
+    function apply() {
+      var yearly = toggle.checked;
+      document.querySelectorAll('[data-monthly]').forEach(function (el) {
+        el.textContent = yearly ? el.getAttribute('data-yearly') : el.getAttribute('data-monthly');
+      });
+      document.getElementById('label-monthly').style.color = yearly ? '' : '#f5f5f7';
+      document.getElementById('label-yearly').style.color = yearly ? '#f5f5f7' : '';
+    }
+    toggle.addEventListener('change', apply);
+    apply();
+  })();
+</script>
+</body>
+</html>
